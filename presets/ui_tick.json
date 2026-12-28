@@ -1,0 +1,56 @@
+{
+  "format": "fmsynth-patch-1",
+  "id": "ui_tick",
+  "name": "UI Soft Tick",
+  "bank": "sfx",
+  "algo": "2op_parallel",
+  "bpm": 140,
+  "note_midi": 72,
+  "pitch_sweep": 0.0,
+  "fx": {
+    "vibrato_rate": 5.0,
+    "vibrato_depth_cents": 0.0,
+    "bits": 10,
+    "downsample": 1
+  },
+  "ops": [
+    {
+      "wave": "triangle",
+      "ratio": 1.0,
+      "level": 0.72,
+      "duty": 0.5,
+      "attack": 0.001,
+      "decay": 0.04,
+      "sustain": 0.05,
+      "release": 0.03
+    },
+    {
+      "wave": "pulse",
+      "ratio": 2.0,
+      "level": 0.28,
+      "duty": 0.125,
+      "attack": 0.001,
+      "decay": 0.02,
+      "sustain": 0.0,
+      "release": 0.02
+    }
+  ],
+  "steps": [
+    0,
+    null,
+    null,
+    null,
+    4,
+    null,
+    null,
+    null,
+    7,
+    null,
+    null,
+    null,
+    12,
+    null,
+    null,
+    null
+  ]
+}
