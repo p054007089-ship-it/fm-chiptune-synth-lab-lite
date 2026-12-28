@@ -1,0 +1,56 @@
+{
+  "format": "fmsynth-patch-1",
+  "id": "coin_ping",
+  "name": "Coin Ping",
+  "bank": "sfx",
+  "algo": "2op_serial",
+  "bpm": 120,
+  "note_midi": 79,
+  "pitch_sweep": 0.0,
+  "fx": {
+    "vibrato_rate": 5.0,
+    "vibrato_depth_cents": 0.0,
+    "bits": 16,
+    "downsample": 1
+  },
+  "ops": [
+    {
+      "wave": "sine",
+      "ratio": 1.0,
+      "level": 0.9,
+      "duty": 0.5,
+      "attack": 0.002,
+      "decay": 0.16,
+      "sustain": 0.18,
+      "release": 0.14
+    },
+    {
+      "wave": "sine",
+      "ratio": 2.0,
+      "level": 0.85,
+      "duty": 0.5,
+      "attack": 0.001,
+      "decay": 0.08,
+      "sustain": 0.05,
+      "release": 0.06
+    }
+  ],
+  "steps": [
+    0,
+    5,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    5,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ]
+}
