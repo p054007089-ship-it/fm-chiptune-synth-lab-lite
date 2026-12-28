@@ -21,7 +21,7 @@ Exit codes: `0` valid, `1` validation error, `2` usage / input error.
 ## Try the Browser Tool & Pro Edition
 
 * **Free Browser Synth (6 presets, playable keyboard & 16-step sequencer)**: play & tweak 2-op patches offline
-* **Pro Studio (24 presets, 4-op FM synthesis, 16-bit WAV & seamless 8-bar loop export, batch CLI & Godot 4 `.import` helper)**: [Try Free in Browser & Get Pro — $5.99 on itch.io (Reg. $7.99)](https://hocheung5.gumroad.com/l/fm-chiptune-synth-patch-lab/LAUNCH)
+* **Pro Studio (24 presets, 4-op FM synthesis, 16-bit WAV & seamless 8-bar loop export, batch CLI & Godot 4 `.import` helper)**: [Try Free in Browser & Get Pro — $5.99 on itch.io (Reg. $7.99)](https://p054007089.itch.io/fm-chiptune-synth-patch-lab)
 
 ## Honest scope
 
