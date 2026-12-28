@@ -3,6 +3,12 @@
 Open-source **2-operator FM patch validator & preset inspector** (`fmsynth-patch-1` JSON schema, Python 3.9+ stdlib only).
 Zero external dependencies, zero generative AI audio, zero hardware/software trademarks.
 
+<p align="center">
+  <strong><a href="https://p054007089.itch.io/fm-chiptune-synth-patch-lab" target="_blank" rel="noopener">&#9654; Try Free Browser Synth &amp; 16-Step Sequencer on itch.io</a></strong>
+  &nbsp;&middot;&nbsp;
+  <a href="https://p054007089.itch.io/fm-chiptune-synth-patch-lab" target="_blank" rel="noopener">Pro Studio (24 Presets + 4-Op FM + WAV Loop) — $5.99 (Reg. $7.99)</a>
+</p>
+
 ## Included
 
 * `fm_lite.py` — CLI validator (`presets`, `validate`) for 2-op `fmsynth-patch-1` patches
