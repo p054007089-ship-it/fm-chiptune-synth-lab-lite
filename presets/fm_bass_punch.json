@@ -1,0 +1,56 @@
+{
+  "format": "fmsynth-patch-1",
+  "id": "fm_bass_punch",
+  "name": "FM Bass Punch",
+  "bank": "bass_lead",
+  "algo": "2op_serial",
+  "bpm": 124,
+  "note_midi": 38,
+  "pitch_sweep": 0.0,
+  "fx": {
+    "vibrato_rate": 5.0,
+    "vibrato_depth_cents": 0.0,
+    "bits": 16,
+    "downsample": 1
+  },
+  "ops": [
+    {
+      "wave": "sine",
+      "ratio": 1.0,
+      "level": 0.95,
+      "duty": 0.5,
+      "attack": 0.003,
+      "decay": 0.16,
+      "sustain": 0.35,
+      "release": 0.08
+    },
+    {
+      "wave": "sine",
+      "ratio": 2.0,
+      "level": 2.2,
+      "duty": 0.5,
+      "attack": 0.002,
+      "decay": 0.09,
+      "sustain": 0.15,
+      "release": 0.05
+    }
+  ],
+  "steps": [
+    0,
+    null,
+    0,
+    null,
+    null,
+    0,
+    3,
+    null,
+    5,
+    null,
+    5,
+    null,
+    7,
+    null,
+    3,
+    2
+  ]
+}
