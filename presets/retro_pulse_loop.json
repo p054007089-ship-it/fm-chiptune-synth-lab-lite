@@ -1,0 +1,56 @@
+{
+  "format": "fmsynth-patch-1",
+  "id": "retro_pulse_loop",
+  "name": "Retro Pulse Loop",
+  "bank": "ambient",
+  "algo": "2op_parallel",
+  "bpm": 108,
+  "note_midi": 57,
+  "pitch_sweep": 0.0,
+  "fx": {
+    "vibrato_rate": 5.0,
+    "vibrato_depth_cents": 0.0,
+    "bits": 10,
+    "downsample": 1
+  },
+  "ops": [
+    {
+      "wave": "pulse",
+      "ratio": 1.0,
+      "level": 0.55,
+      "duty": 0.25,
+      "attack": 0.008,
+      "decay": 0.18,
+      "sustain": 0.5,
+      "release": 0.16
+    },
+    {
+      "wave": "triangle",
+      "ratio": 0.5,
+      "level": 0.45,
+      "duty": 0.5,
+      "attack": 0.01,
+      "decay": 0.2,
+      "sustain": 0.65,
+      "release": 0.18
+    }
+  ],
+  "steps": [
+    0,
+    null,
+    7,
+    null,
+    10,
+    null,
+    7,
+    null,
+    5,
+    null,
+    12,
+    null,
+    10,
+    null,
+    5,
+    null
+  ]
+}
