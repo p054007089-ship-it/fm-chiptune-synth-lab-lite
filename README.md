@@ -6,7 +6,7 @@ Zero external dependencies, zero generative AI audio, zero hardware/software tra
 <p align="center">
   <strong><a href="https://p054007089.itch.io/fm-chiptune-synth-patch-lab" target="_blank" rel="noopener">&#9654; Try Free Browser Synth &amp; 16-Step Sequencer on itch.io</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://p054007089.itch.io/fm-chiptune-synth-patch-lab" target="_blank" rel="noopener">Pro Studio (24 Presets + 4-Op FM + WAV Loop) — $2.99 (Reg. $7.99)</a>
+  <a href="https://p054007089.itch.io/fm-chiptune-synth-patch-lab" target="_blank" rel="noopener">Pro Studio (24 Presets + 4-Op FM + WAV Loop) — $2.99 One-Time</a>
 </p>
 
 ## Included
@@ -27,7 +27,7 @@ Exit codes: `0` valid, `1` validation error, `2` usage / input error.
 ## Try the Browser Tool & Pro Edition
 
 * **Free Browser Synth (6 presets, playable keyboard & 16-step sequencer)**: play & tweak 2-op patches offline
-* **Pro Studio (24 presets, 4-op FM synthesis, 16-bit WAV & seamless 8-bar loop export, batch CLI & Godot 4 `.import` helper)**: [Try Free in Browser & Get Pro — $2.99 on itch.io (Reg. $7.99)](https://p054007089.itch.io/fm-chiptune-synth-patch-lab)
+* **Pro Studio (24 presets, 4-op FM synthesis, 16-bit WAV & seamless 8-bar loop export, batch CLI & Godot 4 `.import` helper)**: [Try Free in Browser & Get Pro — $2.99 One-Time on itch.io](https://p054007089.itch.io/fm-chiptune-synth-patch-lab)
 
 ## Honest scope
 
